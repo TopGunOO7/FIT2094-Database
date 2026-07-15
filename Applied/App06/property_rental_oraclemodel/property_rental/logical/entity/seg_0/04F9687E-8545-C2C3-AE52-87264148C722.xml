@@ -1,0 +1,92 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="04F9687E-8545-C2C3-AE52-87264148C722" name="MAINTENENCE">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:31:03 UTC</createdTime>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="prop_no " id="F4B14D66-6F9F-394F-5FEA-4D517F92F39D">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:00:05 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique property identifier]]></commentInRDBMS>
+<generatorID>DEE58A9C-F21D-7809-E518-01551840256C</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<referedAttribute>021A1BBA-FE29-7D62-FCFC-254B41DCB542</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="maint_datetime" id="44569E77-BD55-275A-D9D3-6214E4E6405C">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:31:33 UTC</createdTime>
+<commentInRDBMS><![CDATA[Date maintenance was carried out]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="maint_desc" id="987294E6-96BA-D1F4-BCCF-5813DCFFBDDB">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:32:37 UTC</createdTime>
+<commentInRDBMS><![CDATA[Desciption of maintenace carried out]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="maint_cost " id="998F62D6-9E4E-6EE0-3057-56537F77ACC4">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:33:04 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cost of maintenace item]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,8,2</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="0E1DA0F1-4700-906C-C312-696C99B78142" name="MAINTENENCE PK">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:31:59 UTC</createdTime>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>44569E77-BD55-275A-D9D3-6214E4E6405C</attributeRef>
+<attributeRef>F4B14D66-6F9F-394F-5FEA-4D517F92F39D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

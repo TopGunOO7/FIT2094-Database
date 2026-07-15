@@ -1,0 +1,121 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="DF09AD86-819E-48B7-5C1D-9571A11EDD87" name="PAYMENT">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:37:24 UTC</createdTime>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name=" pay_no " id="0DEDEE09-F735-D874-0BE1-CABBEA66B0B3">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:37:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[Receipt number of payment]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+</Attribute>
+<Attribute name=" pay_date" id="442FE7F5-FD17-3D53-F061-454770EFFABB">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:38:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Date of payment]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pay_type " id="19457AB4-3FC6-A0B3-36E5-B678CF706A20">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:38:25 UTC</createdTime>
+<commentInRDBMS><![CDATA[Type of payment (Bond, Damage, Rental)]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pay_amount " id="4EBF0E6A-3A04-52F7-6148-38C3A77680B0">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:38:56 UTC</createdTime>
+<commentInRDBMS><![CDATA[Amount of payment]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,6,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="paymethod_id" id="3F41B7A5-CCAB-0CD6-1E38-D704DC529A9D">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:54:42 UTC</createdTime>
+<commentInRDBMS><![CDATA[Payment method identifier]]></commentInRDBMS>
+<generatorID>8A00AACC-BF1A-4C21-D5FF-97D880341C53</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<referedAttribute>A043127B-6105-751E-B1DC-82D01E4A694B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rent_agreement_no" id="186975BD-F315-C281-8096-50C6AF33F67C">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:06:40 UTC</createdTime>
+<commentInRDBMS><![CDATA[Rental identifier]]></commentInRDBMS>
+<generatorID>37670A37-96F1-8E19-6DD6-4B4CCB462005</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<referedAttribute>9D023A43-EBE9-7381-A314-BFF0541D63CA</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="CC5ECCC0-4F5C-04DA-44F6-45F8281F3D89" name="PAYMENT PK">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:37:59 UTC</createdTime>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>0DEDEE09-F735-D874-0BE1-CABBEA66B0B3</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

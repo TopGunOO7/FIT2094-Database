@@ -1,0 +1,134 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A57A46FE-2D3B-014E-4671-EA16665FC24B" name="PAYMENT">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<generatorID>DF09AD86-819E-48B7-5C1D-9571A11EDD87</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="pay_no" id="F8AE4DD4-A362-B3AB-ACF6-3D458BEBF683">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Receipt number of payment]]></commentInRDBMS>
+<generatorID>0DEDEE09-F735-D874-0BE1-CABBEA66B0B3</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pay_date" id="7840B57D-F90A-B46A-8075-4FECB280F581">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Date of payment]]></commentInRDBMS>
+<generatorID>442FE7F5-FD17-3D53-F061-454770EFFABB</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pay_type" id="F0969CDE-DA4F-EF37-3070-F9F1DD2C7D42">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Type of payment (Bond, Damage, Rental)]]></commentInRDBMS>
+<generatorID>19457AB4-3FC6-A0B3-36E5-B678CF706A20</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pay_amount" id="2E3889CD-BEC4-DE05-1744-6041DEC51017">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Amount of payment]]></commentInRDBMS>
+<generatorID>4EBF0E6A-3A04-52F7-6148-38C3A77680B0</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,6,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="paymethod_id" id="43827C8A-2739-2944-820A-0DC0FB674F06">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Payment method identifier]]></commentInRDBMS>
+<generatorID>3F41B7A5-CCAB-0CD6-1E38-D704DC529A9D</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="111B450F-3E36-D65C-22C2-6796822B9CE0" referredColumn="C6C6F8EA-7323-F8F5-6E63-61D1E191C963"/>
+</associations>
+</Column>
+<Column name="rent_agreement_no" id="F849D040-3402-9E14-1E5C-C4C11938C37D">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Rental identifier]]></commentInRDBMS>
+<generatorID>186975BD-F315-C281-8096-50C6AF33F67C</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="47DBCEF7-4012-1270-E471-995A0C97DBF0" referredColumn="AACC7A06-6F3D-C41A-2AAC-79AEEE8BF2C7"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="23FCC100-0C7B-FD35-41D2-F2A90FC449CD" name="PAYMENT_PK">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<generatorID>CC5ECCC0-4F5C-04DA-44F6-45F8281F3D89</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F8AE4DD4-A362-B3AB-ACF6-3D458BEBF683"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AFCBE5FF-5E7B-D87F-98D0-321CDE2B2E3B" name="paymethod_payment_fk">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<generatorID>8A00AACC-BF1A-4C21-D5FF-97D880341C53</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="43827C8A-2739-2944-820A-0DC0FB674F06"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FB16102B-5518-E4C9-135E-D9EC4490E05F" name="rent_payment_fk">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<generatorID>37670A37-96F1-8E19-6DD6-4B4CCB462005</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F849D040-3402-9E14-1E5C-C4C11938C37D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

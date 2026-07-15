@@ -1,0 +1,148 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="12360CAD-4708-B666-D7CE-99B9A85E3690" name="RENT">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<generatorID>F93F0F77-79EE-FE38-9DF7-55DF62944AC5</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rent_agreement_no" id="AACC7A06-6F3D-C41A-2AAC-79AEEE8BF2C7">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Rental identifier]]></commentInRDBMS>
+<generatorID>9D023A43-EBE9-7381-A314-BFF0541D63CA</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="rent_lease_start" id="55E49676-0F29-BC53-6312-2CA26BE2D9B6">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Date on which rental agreement starts]]></commentInRDBMS>
+<generatorID>3EC8B886-2AC7-F05D-FAF5-ACBF9AF51B29</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="rent_weekly_rate" id="5532D5CE-9E7D-AC4C-255F-738217E5AF68">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Weekly rental rate paid by tenant]]></commentInRDBMS>
+<generatorID>D4A51E6C-D4C6-999B-E0D0-9394C7ADA015</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,6,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="rent_bond" id="3BC06C95-873E-E9E2-BD3C-AF410B6C145B">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Bond paid by tenant]]></commentInRDBMS>
+<generatorID>40BC1414-8370-8E5B-D3A9-0663034D3B14</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,6,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="rent_lease_period" id="89FE904C-F5ED-46CA-CC78-3E5449BC33B9">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Period in months for lease]]></commentInRDBMS>
+<generatorID>4FB706E0-E067-A438-85A6-24CDFBC669DC</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="prop_no" id="D76E4419-0515-C866-BB30-3F41A2BB1BD2">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique property identifier]]></commentInRDBMS>
+<generatorID>59533D5B-F7BE-5FA9-A8BD-CF95295A88C0</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F8491AAD-296E-3BB3-DBF8-A61015B4FE7B" referredColumn="D02C8AE5-B0A0-1F06-0BC6-1EEE650C3064"/>
+</associations>
+</Column>
+<Column name="tenant_no" id="EB667A72-EA9F-0DFB-F7A0-852F20DCC194">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique identifier for tenant]]></commentInRDBMS>
+<generatorID>38544B40-335A-1DCC-D4B7-261654383B76</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E5D78ECA-E03C-3BAF-C1BE-F59BEB1B0010" referredColumn="4C800846-A329-202A-1C7C-45B1AD50C090"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0939DCBA-3549-08A9-EEE9-820815BF9E9F" name="RENT_PK">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<generatorID>E9049268-5909-7C9D-5A27-EE4F9FC4D110</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AACC7A06-6F3D-C41A-2AAC-79AEEE8BF2C7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D0825A91-2E02-7A7A-6211-1633A3C7DFD0" name="property_rent_fk">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<generatorID>36591B27-A6E4-9809-57AC-BDADD5FC9846</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D76E4419-0515-C866-BB30-3F41A2BB1BD2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5613A10C-7E55-7366-2B89-69BD7DCF17C2" name="rent_tenant_fk">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<generatorID>7B608CAA-EC9D-46B3-4EFE-C0D69ACDCE4E</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EB667A72-EA9F-0DFB-F7A0-852F20DCC194"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

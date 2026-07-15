@@ -1,0 +1,205 @@
+-- Q1
+SELECT
+    AVG(DRONE_FLIGHT_TIME)
+FROM
+    DRONE.DRONE;
+
+-- Q2
+SELECT
+    DT_CODE,
+    AVG(DRONE_FLIGHT_TIME)
+FROM
+    DRONE.DRONE
+GROUP BY
+    DT_CODE
+ORDER BY
+    DT_CODE;
+
+-- Q3
+SELECT
+    CUST_ID,
+    COUNT(*) AS NO_OF_COURSES_TAKEN
+FROM
+    DRONE.CUST_TRAIN
+GROUP BY
+    CUST_ID
+ORDER BY
+    CUST_ID;
+
+-- Q4
+SELECT
+    AVG(COUNT(*)) AS AVERAGE_NO_COURSES_TAKEN
+FROM
+    DRONE.CUST_TRAIN
+GROUP BY
+    CUST_ID;
+
+-- Q5
+SELECT
+    CUST_ID,
+    TRAIN_CODE,
+    COUNT(*) AS NO_OF_COURSES_TAKEN
+FROM
+    DRONE.CUST_TRAIN
+GROUP BY
+    CUST_ID,
+    TRAIN_CODE
+ORDER BY
+    CUST_ID,
+    TRAIN_CODE;
+
+-- Q6
+SELECT
+    CUST_ID,
+    TRAIN_CODE,
+    COUNT(TRAIN_CODE) AS NO_OF_COURSES_TAKEN
+FROM
+    DRONE.CUST_TRAIN
+GROUP BY
+    CUST_ID,
+    TRAIN_CODE
+ORDER BY
+    CUST_ID,
+    TRAIN_CODE;
+
+-- Q7
+SELECT
+    CUST_ID,
+    TO_CHAR(CT_DATE_START, 'yyyy') AS YEAR,
+    COUNT(TRAIN_CODE)              AS NO_OF_COURSES_TAKEN
+FROM
+    DRONE.CUST_TRAIN
+GROUP BY
+    CUST_ID,
+    TO_CHAR(CT_DATE_START, 'yyyy')
+ORDER BY
+    CUST_ID,
+    YEAR;
+
+-- Q8
+SELECT
+    CUST_ID,
+    TRAIN_CODE,
+    COUNT(TRAIN_CODE) AS NO_OF_COURSES_TAKEN
+FROM
+    DRONE.CUST_TRAIN
+GROUP BY
+    CUST_ID,
+    TRAIN_CODE
+HAVING
+    COUNT(TRAIN_CODE) > 1
+ORDER BY
+    CUST_ID,
+    TRAIN_CODE;
+
+-- Q9
+SELECT
+    DT_CODE,
+    AVG(DRONE_FLIGHT_TIME) AS AVERAGE_DRONE_FLIGHT
+FROM
+    DRONE.DRONE
+GROUP BY
+    DT_CODE
+HAVING
+    AVG(DRONE_FLIGHT_TIME) > 50
+ORDER BY
+    DT_CODE;
+
+-- Q10
+SELECT
+    DT_CODE,
+    AVG(DRONE_FLIGHT_TIME) AS AVERAGE_DRONE_FLIGHT
+FROM
+    DRONE.DRONE
+WHERE
+    TO_CHAR(DRONE_PUR_DATE, 'yyyy') = 2021
+GROUP BY
+    DT_CODE
+HAVING
+    AVG(DRONE_FLIGHT_TIME) > 50
+ORDER BY
+    DT_CODE;
+
+-- Q11
+SELECT
+    *
+FROM
+    DRONE.DRONE
+WHERE
+    DRONE_FLIGHT_TIME > (
+        SELECT
+            AVG(DRONE_FLIGHT_TIME)
+        FROM
+            DRONE.DRONE
+    )
+ORDER BY
+    DRONE_ID;
+
+-- Q12
+SELECT
+    AVG(DRONE_PUR_PRICE)
+FROM
+    DRONE.DRONE
+GROUP BY
+    DRONE_PUR_DATE;
+
+-- Q13
+SELECT
+    *
+FROM
+    DRONE.DRONE
+WHERE
+    DRONE_PUR_PRICE > (
+        SELECT
+            AVG(DRONE_PUR_PRICE)
+        FROM
+            DRONE.DRONE
+        GROUP BY
+            DRONE_PUR_DATE
+    );
+
+-- Q14
+SELECT
+    DT_CODE,
+    DT_MODEL,
+    DRONE_ID,
+    DRONE_PUR_PRICE
+FROM
+         DRONE.DRONE_TYPE
+    NATURAL JOIN DRONE.DRONE
+WHERE
+    ( DT_CODE, DRONE_PUR_PRICE ) IN (
+        SELECT
+            DT_CODE, MAX(DRONE_PUR_PRICE)
+        FROM
+                 DRONE.DRONE_TYPE
+            NATURAL JOIN DRONE.DRONE
+        GROUP BY
+            DT_CODE
+    );
+
+-- Q15
+SELECT
+    drone_id,
+    dt_code,
+    drone_pur_price,
+    to_char(drone_pur_date,'yyyy') as yearpurchased,
+    manuf_name
+FROM
+         drone.drone
+    NATURAL JOIN drone.drone_type
+    NATURAL JOIN drone.manufacturer
+WHERE
+    drone_pur_price < (
+        SELECT
+            AVG(drone_pur_price)
+        FROM
+                 drone.drone
+            NATURAL JOIN drone.drone_type
+            NATURAL JOIN drone.manufacturer
+        WHERE
+            upper(manuf_name) = 'DJI DA-JIANG INNOVATIONS'
+    )
+ORDER BY
+    drone_id;
+

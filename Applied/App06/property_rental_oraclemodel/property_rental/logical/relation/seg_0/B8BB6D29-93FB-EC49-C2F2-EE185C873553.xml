@@ -1,0 +1,25 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="damage_payment_fk" directorySegmentName="seg_0" id="B8BB6D29-93FB-EC49-C2F2-EE185C873553">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:11:22 UTC</createdTime>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<sourceTransferable>false</sourceTransferable>
+<targetTransferable>false</targetTransferable>
+<sourcePk>85E8CB67-E72C-9709-ACFF-E3989AA4F44A</sourcePk>
+<targetPk>CC5ECCC0-4F5C-04DA-44F6-45F8281F3D89</targetPk>
+<dominantRole>DF09AD86-819E-48B7-5C1D-9571A11EDD87</dominantRole>
+<identifying>false</identifying>
+<nameOnSource>paid_for</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>21512701-ACD9-D099-A641-EEF3585BD253</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>DF09AD86-819E-48B7-5C1D-9571A11EDD87</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

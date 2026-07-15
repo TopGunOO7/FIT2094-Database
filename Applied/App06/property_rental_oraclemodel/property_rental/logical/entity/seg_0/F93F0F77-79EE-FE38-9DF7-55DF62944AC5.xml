@@ -1,0 +1,136 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F93F0F77-79EE-FE38-9DF7-55DF62944AC5" name="RENT">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:42:32 UTC</createdTime>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="rent_agreement_no" id="9D023A43-EBE9-7381-A314-BFF0541D63CA">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:42:50 UTC</createdTime>
+<commentInRDBMS><![CDATA[Rental identifier]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rent_lease_start" id="3EC8B886-2AC7-F05D-FAF5-ACBF9AF51B29">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:43:10 UTC</createdTime>
+<commentInRDBMS><![CDATA[Date on which rental agreement starts]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rent_weekly_rate" id="D4A51E6C-D4C6-999B-E0D0-9394C7ADA015">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:43:39 UTC</createdTime>
+<commentInRDBMS><![CDATA[Weekly rental rate paid by tenant]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,6,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rent_bond" id="40BC1414-8370-8E5B-D3A9-0663034D3B14">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:44:03 UTC</createdTime>
+<commentInRDBMS><![CDATA[Bond paid by tenant]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,6,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name=" rent_lease_period" id="4FB706E0-E067-A438-85A6-24CDFBC669DC">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:44:28 UTC</createdTime>
+<commentInRDBMS><![CDATA[Period in months for lease]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="prop_no " id="59533D5B-F7BE-5FA9-A8BD-CF95295A88C0">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:03:52 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique property identifier]]></commentInRDBMS>
+<generatorID>36591B27-A6E4-9809-57AC-BDADD5FC9846</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<referedAttribute>021A1BBA-FE29-7D62-FCFC-254B41DCB542</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tenant_no " id="38544B40-335A-1DCC-D4B7-261654383B76">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:04:34 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique identifier for tenant]]></commentInRDBMS>
+<generatorID>7B608CAA-EC9D-46B3-4EFE-C0D69ACDCE4E</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<referedAttribute>9C0622D3-1A46-D5F5-94BB-821AF0605E49</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="E9049268-5909-7C9D-5A27-EE4F9FC4D110" name="RENT PK">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:42:59 UTC</createdTime>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>9D023A43-EBE9-7381-A314-BFF0541D63CA</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

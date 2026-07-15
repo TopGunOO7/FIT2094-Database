@@ -1,0 +1,120 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="6D2461A9-0A02-4DF2-D194-6983A4F25F05" name="ADDRESS">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-28 13:54:13 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="addr_id" id="2B07E7DB-F64B-F905-3F78-7061260D8C29">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-29 00:07:20 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique address identifier (surrogate key)]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="addr_street" id="20D73AC5-C889-F48C-119F-BBA711C0624D">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-28 13:54:20 UTC</createdTime>
+<commentInRDBMS><![CDATA[Passenger address street name (including street number)]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="addr_town" id="87D19798-4CE7-6296-90D4-1B14C2701F3B">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-28 13:56:00 UTC</createdTime>
+<commentInRDBMS><![CDATA[Passenger address town]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="addr_postcode" id="5786B685-1CFF-CF7F-99BA-3916E0CE604B">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-28 13:56:19 UTC</createdTime>
+<commentInRDBMS><![CDATA[Passenger address postcode]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="country_code" id="DA89C82D-1065-FAF6-533C-EFDA798658F3">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:19:40 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique country identifier]]></commentInRDBMS>
+<generatorID>21FAFD5E-72B8-0560-DA11-6099FDCD1EA3</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<referedAttribute>D77F5C9E-1990-D497-D051-01BAE56D6AE5</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="9363C647-3DB0-FA77-745D-0E599C10C491" name="ADDRESS PK">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-28 13:55:10 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>2B07E7DB-F64B-F905-3F78-7061260D8C29</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="4B496161-AA52-32F8-C1B4-531EF253DAC8" name="ADDRESS_UQ">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-29 00:15:42 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<newElementsIDs>20D73AC5-C889-F48C-119F-BBA711C0624D,87D19798-4CE7-6296-90D4-1B14C2701F3B,5786B685-1CFF-CF7F-99BA-3916E0CE604B,21FAFD5E-72B8-0560-DA11-6099FDCD1EA3</newElementsIDs>
+<usedAttributes>
+<attributeRef>20D73AC5-C889-F48C-119F-BBA711C0624D</attributeRef>
+<attributeRef>87D19798-4CE7-6296-90D4-1B14C2701F3B</attributeRef>
+<attributeRef>5786B685-1CFF-CF7F-99BA-3916E0CE604B</attributeRef>
+<attributeRef>DA89C82D-1065-FAF6-533C-EFDA798658F3</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="E4B2D9B9-4546-F018-A925-AD939764300B" containerWithKeyObject="820C02EC-7F82-177D-DD2C-675E59DFFE59" localFKIndex="96B3A2C1-2288-0EDA-8B9E-A34AE742C7BD" name="rent_damage">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<generatorID>570C1D94-033B-FB64-523B-24757DCC38F3</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<referredTableLongName>RENT</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>12360CAD-4708-B666-D7CE-99B9A85E3690</referredTableID>
+<keyObject>0939DCBA-3549-08A9-EEE9-820815BF9E9F</keyObject>
+<referredKeyID>0939DCBA-3549-08A9-EEE9-820815BF9E9F</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>rent_agreement_no</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

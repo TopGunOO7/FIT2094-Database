@@ -1,0 +1,22 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="paymethod_payment_fk" directorySegmentName="seg_0" id="8A00AACC-BF1A-4C21-D5FF-97D880341C53">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:51:48 UTC</createdTime>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<sourcePk>0AF9571A-170F-A3E5-2F86-FB21C020EEC2</sourcePk>
+<targetPk>CC5ECCC0-4F5C-04DA-44F6-45F8281F3D89</targetPk>
+<identifying>false</identifying>
+<nameOnSource>is_used_in</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>C53DBCA9-16DE-1CF8-8076-49DEED2B2887</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>DF09AD86-819E-48B7-5C1D-9571A11EDD87</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

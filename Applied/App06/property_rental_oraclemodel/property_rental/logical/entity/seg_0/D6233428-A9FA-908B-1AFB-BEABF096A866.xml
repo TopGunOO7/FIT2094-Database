@@ -1,0 +1,148 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D6233428-A9FA-908B-1AFB-BEABF096A866" name="TENANT">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:45:45 UTC</createdTime>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="tenant_no " id="9C0622D3-1A46-D5F5-94BB-821AF0605E49">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:45:51 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique identifier for tenant]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tenant_famname" id="DD5A9BC0-77B9-3E9A-5B8B-1D15F9584932">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:46:09 UTC</createdTime>
+<commentInRDBMS><![CDATA[Family name of tenant]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tenant_givname" id="2BB3EE01-22AF-2A20-BD1B-DEECA50190F4">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:46:35 UTC</createdTime>
+<commentInRDBMS><![CDATA[Given name of tenant]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tenant_street" id="FD39BF4D-E5BD-647C-1D97-E1CDF3727F1D">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:46:57 UTC</createdTime>
+<commentInRDBMS><![CDATA[Contact street address for tenant]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>40</dataTypeSize>
+<ownDataTypeParameters>40,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tenant_city " id="17932A2F-B59D-CCA5-F276-C793B400F933">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:47:21 UTC</createdTime>
+<commentInRDBMS><![CDATA[Contact city for tenant]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tenant_state" id="1CE9EC41-1606-4775-D1A7-D34A30A5FB40">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:47:42 UTC</createdTime>
+<commentInRDBMS><![CDATA[Contact state address for tenant]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
+<ownDataTypeParameters>3,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tenant_pcode" id="15122C93-F27A-7A93-A18A-D1705B3847FF">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:48:11 UTC</createdTime>
+<commentInRDBMS><![CDATA[Contact postcode for tenant]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>4</dataTypeSize>
+<ownDataTypeParameters>4,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tenant_phone " id="B1D0EEC8-60D5-4A60-7D8B-431772549F08">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:48:33 UTC</createdTime>
+<commentInRDBMS><![CDATA[Phone number of tenant]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="D4076E47-B486-DA6D-D01C-737EB732BA7D" name="TENANT PK">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:46:02 UTC</createdTime>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>9C0622D3-1A46-D5F5-94BB-821AF0605E49</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

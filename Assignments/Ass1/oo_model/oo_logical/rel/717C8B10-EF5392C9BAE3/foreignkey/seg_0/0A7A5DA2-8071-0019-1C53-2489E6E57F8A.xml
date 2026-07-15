@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="0A7A5DA2-8071-0019-1C53-2489E6E57F8A" containerWithKeyObject="B28AC24A-E4CD-D464-EBDE-1ED0C1AE1F30" localFKIndex="24403E1E-FB72-3F9D-44CA-FE77C6F3CB81" name="guardian_pass_fk">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<generatorID>FC707022-545F-3CF2-475C-917D46780A82</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<referredTableLongName>PASSENGER</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>B28AC24A-E4CD-D464-EBDE-1ED0C1AE1F30</referredTableID>
+<keyObject>ADEE35FE-8455-1866-66EF-73B80832BD88</keyObject>
+<referredKeyID>ADEE35FE-8455-1866-66EF-73B80832BD88</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>pass_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

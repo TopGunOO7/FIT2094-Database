@@ -1,0 +1,167 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B28AC24A-E4CD-D464-EBDE-1ED0C1AE1F30" name="PASSENGER">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<generatorID>F51EB2D9-36C3-F95F-BCE2-4F62909E8CEF</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="pass_id" id="EA9D0191-68DF-40F8-DCCD-6D4CBA8BFE99">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique passenger identifier and if the passenger are designated as a guardian for minors it will be a unique guardian identifier.]]></commentInRDBMS>
+<generatorID>3155F30C-1BBE-4B4A-845D-D14936C0DA58</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pass_fname" id="6039AD7F-4225-F12A-081C-91C524F7ABD5">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[The passenger first name]]></commentInRDBMS>
+<generatorID>B9080FE9-2999-34A5-8AE1-04D4BB1A4B07</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pass_lname" id="A6DED130-647A-124F-AC9F-C4CA18C0489A">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[The passenger last name ]]></commentInRDBMS>
+<generatorID>9BA055A5-1B40-FB64-C99C-20C6E997983F</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pass_phone" id="8E1091BB-B5C1-5B1D-9167-57521D713C39">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[Passenger's contact phone number (recorded only for adults; minors use guardian's contact)]]></commentInRDBMS>
+<generatorID>73347362-68C6-4535-6FF7-345D62AEC755</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pass_gender" id="1C447E8E-3BEC-EC25-6EC1-DA0354AD5896">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[The gender of the passenger M-male and F-female]]></commentInRDBMS>
+<generatorID>F16C4B63-D738-D681-32EF-560B8C54AD74</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<constraintName>chk_passgender</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="F" description="Female"/>
+<valueDef value="M" description="Male"/>
+</listOfValues>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pass_dob" id="5AA7B8B9-A2F0-5264-D3D0-B61226804C1C">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[The passenger's date of birth]]></commentInRDBMS>
+<generatorID>E1318B9B-0E49-C342-BFA0-0DE7230DA0EB</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="addr_id" id="8B5984C4-57EF-5F16-43B6-4205FEA403D3">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique address identifier (surrogate key)]]></commentInRDBMS>
+<generatorID>ABFFED6A-9A36-FD24-7029-48F139ADC6E9</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DBB3DD2B-98C0-E894-8416-CACFD6EE466B" referredColumn="A2558C3A-9724-0A28-96B2-F881C6EBDC02"/>
+</associations>
+</Column>
+<Column name="guardian_id" id="71294BFF-ECED-FF9D-55C8-726B083E9CB9">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique passenger identifier and if the passenger are designated as a guardian for minors it will be a unique guardian identifier.]]></commentInRDBMS>
+<generatorID>A760A65B-CCBA-575A-E034-934C1961740A</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0A7A5DA2-8071-0019-1C53-2489E6E57F8A" referredColumn="EA9D0191-68DF-40F8-DCCD-6D4CBA8BFE99"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="ADEE35FE-8455-1866-66EF-73B80832BD88" name="PASSENGER_PK">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<generatorID>1BB7B07E-DA51-069D-D8B7-77EE93C32083</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EA9D0191-68DF-40F8-DCCD-6D4CBA8BFE99"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2B432058-8A59-64E2-7289-2F965948B586" name="address_pass_fk">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<generatorID>15A80FA9-C186-DE7F-9066-00AA94B2641A</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8B5984C4-57EF-5F16-43B6-4205FEA403D3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="24403E1E-FB72-3F9D-44CA-FE77C6F3CB81" name="guardian_pass_fk">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<generatorID>FC707022-545F-3CF2-475C-917D46780A82</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="71294BFF-ECED-FF9D-55C8-726B083E9CB9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

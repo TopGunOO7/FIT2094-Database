@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="8E179440-D075-990B-7C46-C5740A45FCB4" mainViewID="E0364489-713D-98AC-9C4D-5AEB56749886">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-22 14:03:55 UTC</createdTime>
+<ownerDesignName>property_rental</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

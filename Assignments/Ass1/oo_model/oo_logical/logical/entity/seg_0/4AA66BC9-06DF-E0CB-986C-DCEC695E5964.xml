@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="4AA66BC9-06DF-E0CB-986C-DCEC695E5964" name="CABIN">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-26 15:13:10 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cabin_no" id="850D4C6E-A1FB-01DE-B285-1EF407699173">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-26 15:13:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique cabin identifier for a cabin on a  ship]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>5,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ship_code" id="B3C81131-594D-D840-8FE7-DFE1A444DAB7">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-27 04:37:27 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique ship identifier]]></commentInRDBMS>
+<generatorID>853FDAC4-051F-D6A2-14DB-2658055DFA28</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<referedAttribute>215C50DE-ECDF-8EA5-2D58-132DBC1E21B0</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cabin_class" id="2B8484CD-E0B7-1EA8-7554-DA0BC85E2079">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-26 15:14:26 UTC</createdTime>
+<commentInRDBMS><![CDATA[The class (quality of experience and services availabe) of a cabin in a ship
+I-Interior, B-Balcony, O-Ocean View, S-Suite]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<constraintName>chk_cabinclass</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="B" description="Balcony"/>
+<valueDef value="I" description="Interior"/>
+<valueDef value="O" description="Ocean View"/>
+<valueDef value="S" description="Suite"/>
+</listOfValues>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cabin_sleeping_cap" id="27276394-4F9F-835F-20D2-7D95BE48D55A">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-26 15:24:31 UTC</createdTime>
+<commentInRDBMS><![CDATA[Sleeping capacity of a cabin on a ship ]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<ownDataTypeParameters>,1,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="398C0A43-DD52-D187-2DB0-067B9B5CCDE6" name="CABIN PK">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-26 15:13:47 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>850D4C6E-A1FB-01DE-B285-1EF407699173</attributeRef>
+<attributeRef>B3C81131-594D-D840-8FE7-DFE1A444DAB7</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

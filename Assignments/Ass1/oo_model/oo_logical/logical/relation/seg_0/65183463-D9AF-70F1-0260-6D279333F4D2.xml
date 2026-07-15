@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="pass_manifest_fk" directorySegmentName="seg_0" id="65183463-D9AF-70F1-0260-6D279333F4D2">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-28 14:30:29 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<sourcePk>1BB7B07E-DA51-069D-D8B7-77EE93C32083</sourcePk>
+<identifying>true</identifying>
+<nameOnSource>recorded_in</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>F51EB2D9-36C3-F95F-BCE2-4F62909E8CEF</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>66163002-1AD7-7BAF-CD3B-BEFA20AC3A53</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

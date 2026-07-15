@@ -1,0 +1,157 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="F51EB2D9-36C3-F95F-BCE2-4F62909E8CEF" name="PASSENGER">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-27 03:35:37 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="pass_id" id="3155F30C-1BBE-4B4A-845D-D14936C0DA58">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-27 03:35:47 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique passenger identifier and if the passenger are designated as a guardian for minors it will be a unique guardian identifier.]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pass_fname" id="B9080FE9-2999-34A5-8AE1-04D4BB1A4B07">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-27 03:36:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[The passenger first name]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pass_lname" id="9BA055A5-1B40-FB64-C99C-20C6E997983F">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-27 03:36:48 UTC</createdTime>
+<commentInRDBMS><![CDATA[The passenger last name ]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pass_phone" id="73347362-68C6-4535-6FF7-345D62AEC755">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-27 04:04:33 UTC</createdTime>
+<commentInRDBMS><![CDATA[Passenger's contact phone number (recorded only for adults; minors use guardian's contact)]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pass_gender" id="F16C4B63-D738-D681-32EF-560B8C54AD74">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-27 03:37:05 UTC</createdTime>
+<commentInRDBMS><![CDATA[The gender of the passenger M-male and F-female]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<constraintName>chk_passgender</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="F" description="Female"/>
+<valueDef value="M" description="Male"/>
+</listOfValues>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pass_dob" id="E1318B9B-0E49-C342-BFA0-0DE7230DA0EB">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-27 03:38:35 UTC</createdTime>
+<commentInRDBMS><![CDATA[The passenger's date of birth]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="addr_id" id="ABFFED6A-9A36-FD24-7029-48F139ADC6E9">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-29 00:08:23 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique address identifier (surrogate key)]]></commentInRDBMS>
+<generatorID>15A80FA9-C186-DE7F-9066-00AA94B2641A</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<referedAttribute>2B07E7DB-F64B-F905-3F78-7061260D8C29</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="guardian_id" id="A760A65B-CCBA-575A-E034-934C1961740A">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-29 10:00:12 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique passenger identifier and if the passenger are designated as a guardian for minors it will be a unique guardian identifier.]]></commentInRDBMS>
+<generatorID>FC707022-545F-3CF2-475C-917D46780A82</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>3155F30C-1BBE-4B4A-845D-D14936C0DA58</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="1BB7B07E-DA51-069D-D8B7-77EE93C32083" name="PASSENGER PK">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-27 03:36:01 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>3155F30C-1BBE-4B4A-845D-D14936C0DA58</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

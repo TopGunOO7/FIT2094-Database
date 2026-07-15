@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="111B450F-3E36-D65C-22C2-6796822B9CE0" containerWithKeyObject="A57A46FE-2D3B-014E-4671-EA16665FC24B" localFKIndex="AFCBE5FF-5E7B-D87F-98D0-321CDE2B2E3B" name="paymethod_payment_fk">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<generatorID>8A00AACC-BF1A-4C21-D5FF-97D880341C53</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<referredTableLongName>PAYMETHOD</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>F1EC9976-53AC-E698-8D9E-8550800879BE</referredTableID>
+<keyObject>D2FD71D6-75AA-EA63-1CEC-962C6DB19379</keyObject>
+<referredKeyID>D2FD71D6-75AA-EA63-1CEC-962C6DB19379</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>paymethod_id</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

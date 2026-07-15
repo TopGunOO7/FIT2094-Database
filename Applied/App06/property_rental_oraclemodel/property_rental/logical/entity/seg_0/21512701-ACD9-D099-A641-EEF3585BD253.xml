@@ -1,0 +1,122 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="21512701-ACD9-D099-A641-EEF3585BD253" name="DAMAGE">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:34:07 UTC</createdTime>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="dam_no  " id="0FA0377F-F1EA-1A8C-6A01-14FC54361FEF">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:34:20 UTC</createdTime>
+<commentInRDBMS><![CDATA[Damage identifier]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+</Attribute>
+<Attribute name=" dam_datetime  " id="EA90C886-D469-506C-5355-29DC20ABF1A8">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:34:45 UTC</createdTime>
+<commentInRDBMS><![CDATA[Date and time damage occured]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dam_type  " id="35405D27-A431-CCAC-DD37-25258B40FB03">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:35:06 UTC</createdTime>
+<commentInRDBMS><![CDATA[Type of damage]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name=" dam_cost  " id="2A3DDFB2-DF91-33F8-BCBB-13818A46AC34">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:35:35 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cost of repairs for damage]]></commentInRDBMS>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,6,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rent_agreement_no" id="7C0D5330-21F6-3CF4-C246-F1631F43555D">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:09:22 UTC</createdTime>
+<commentInRDBMS><![CDATA[Rental identifier]]></commentInRDBMS>
+<generatorID>570C1D94-033B-FB64-523B-24757DCC38F3</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<referedAttribute>9D023A43-EBE9-7381-A314-BFF0541D63CA</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name=" pay_no " id="FC3B58CC-A9BC-30C9-39DB-86FE23E700CA">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:11:53 UTC</createdTime>
+<commentInRDBMS><![CDATA[Receipt number of payment]]></commentInRDBMS>
+<generatorID>B8BB6D29-93FB-EC49-C2F2-EE185C873553</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>0DEDEE09-F735-D874-0BE1-CABBEA66B0B3</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="85E8CB67-E72C-9709-ACFF-E3989AA4F44A" name="DAMAGE PK">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 03:34:39 UTC</createdTime>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>0FA0377F-F1EA-1A8C-6A01-14FC54361FEF</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

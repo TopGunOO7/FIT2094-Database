@@ -1,0 +1,107 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="6A2FD940-C197-B535-AC8A-4CBD54C503A9" name="PORT">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-26 07:59:44 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="port_code" id="ED99A2FF-9745-154F-A336-68DCFD230F04">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-26 08:00:07 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique port identifier]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>5,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="port_name" id="AEAF5068-9AE0-CFD7-273E-C717A4351207">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-26 08:00:32 UTC</createdTime>
+<commentInRDBMS><![CDATA[Port name ]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="port_latitude" id="D28107F9-05D6-CE86-E93B-31A400532A45">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-26 08:03:58 UTC</createdTime>
+<commentInRDBMS><![CDATA[Latitude coordinate of a port]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,9,6</ownDataTypeParameters>
+</Attribute>
+<Attribute name="port_longitude" id="C7954D93-BD54-BBD6-D88B-842EAF81E49F">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-26 08:11:48 UTC</createdTime>
+<commentInRDBMS><![CDATA[Longitude coordinate of a port]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<dataTypeScale>6</dataTypeScale>
+<ownDataTypeParameters>,9,6</ownDataTypeParameters>
+</Attribute>
+<Attribute name="country_code" id="FDE6EADD-7A7C-D330-B57F-8A35F3310B10">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 01:51:23 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique country identifier]]></commentInRDBMS>
+<generatorID>59EAB0A7-D287-56AF-A6B1-81D00B9F7234</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<referedAttribute>D77F5C9E-1990-D497-D051-01BAE56D6AE5</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="52FD8ACF-E080-42CA-8E19-F86814B6E427" name="PORT PK">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-26 08:00:13 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>ED99A2FF-9745-154F-A336-68DCFD230F04</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

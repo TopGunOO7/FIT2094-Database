@@ -1,0 +1,142 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BF54E8E7-EE54-CE1B-F205-FFEF60F59CDD" name="MANIFEST">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<generatorID>66163002-1AD7-7BAF-CD3B-BEFA20AC3A53</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cruise_id" id="65B65C94-6408-4F7E-1860-4C109F9649B0">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique cruise identifier]]></commentInRDBMS>
+<generatorID>E39F7B04-F378-6EC2-C361-129431B409E2</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D29B31E7-AF9C-8138-34F2-106AF5056DE9" referredColumn="33B2C284-9880-25C3-2C25-44ABC8CB923B"/>
+</associations>
+</Column>
+<Column name="pass_id" id="068B1D8E-D9F1-9EBB-7F01-056E46C4BBEF">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique passenger identifier and if the passenger are designated as a guardian for minors it will be a unique guardian identifier.]]></commentInRDBMS>
+<generatorID>860C6F8D-093E-FDF2-CBA4-A83D5E6DF47E</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="29FC48C8-DDCD-51D2-CDEF-1569EED9F69A" referredColumn="EA9D0191-68DF-40F8-DCCD-6D4CBA8BFE99"/>
+</associations>
+</Column>
+<Column name="man_board_datetime" id="7EB382D7-459E-76D3-99E6-831EC0DD7A42">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[The date and time a passenger boarded the ship]]></commentInRDBMS>
+<generatorID>A52679AB-E706-64D7-E1F0-D41D9B11EE15</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cabin_no" id="FCC14BFA-908A-483F-0ED3-2B71760E3CA1">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique cabin identifier for a cabin on a  ship]]></commentInRDBMS>
+<generatorID>799856FA-E657-6615-CBC1-DE12468BE0F3</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B62A9740-1B2C-3C5A-48B8-2302DC250E2A" referredColumn="E28DDE2C-05F2-D9DB-A703-20F3737B67E1"/>
+</associations>
+</Column>
+<Column name="ship_code" id="F2166460-6E5D-1CF5-C215-6A4A2D58F0E9">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique ship identifier]]></commentInRDBMS>
+<generatorID>3BEC9BEE-3580-4E1A-DF06-F71E658424CE</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B62A9740-1B2C-3C5A-48B8-2302DC250E2A" referredColumn="8DE02E94-492B-1F0C-DF31-6EFDEE55E0DF"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0AAE1C40-31B6-0671-C08C-1C2DDB8E21CE" name="MANIFEST_PK">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<generatorID>55EFAF78-1BED-41DE-C820-1E815C67A74F</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="65B65C94-6408-4F7E-1860-4C109F9649B0"/>
+<colUsage columnID="068B1D8E-D9F1-9EBB-7F01-056E46C4BBEF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D3FA6FE3-7E29-E0AD-E8C2-A817F6AF74F0" name="cabin_manifest_fk">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<generatorID>39B32AEA-762D-3598-B5BA-14DF8140647A</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="FCC14BFA-908A-483F-0ED3-2B71760E3CA1"/>
+<colUsage columnID="F2166460-6E5D-1CF5-C215-6A4A2D58F0E9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="54116A9C-B4D4-76C0-C461-C1D71BCAD939" name="cruise_manifest_fk">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<generatorID>032197C8-F62A-12D6-EB8F-E0AAFC6405ED</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="65B65C94-6408-4F7E-1860-4C109F9649B0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A5AB5A44-297F-72D0-4D41-BB5A06FDE8CD" name="pass_manifest_fk">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<generatorID>65183463-D9AF-70F1-0260-6D279333F4D2</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="068B1D8E-D9F1-9EBB-7F01-056E46C4BBEF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

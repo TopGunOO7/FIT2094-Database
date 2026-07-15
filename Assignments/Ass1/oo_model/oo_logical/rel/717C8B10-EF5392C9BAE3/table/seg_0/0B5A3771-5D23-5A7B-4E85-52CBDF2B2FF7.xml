@@ -1,0 +1,120 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0B5A3771-5D23-5A7B-4E85-52CBDF2B2FF7" name="ADDRESS">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<generatorID>6D2461A9-0A02-4DF2-D194-6983A4F25F05</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="addr_id" id="A2558C3A-9724-0A28-96B2-F881C6EBDC02">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique address identifier (surrogate key)]]></commentInRDBMS>
+<generatorID>2B07E7DB-F64B-F905-3F78-7061260D8C29</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="addr_street" id="5A580934-CF16-4258-AD2E-7B1715084FA7">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[Passenger address street name (including street number)]]></commentInRDBMS>
+<generatorID>20D73AC5-C889-F48C-119F-BBA711C0624D</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="addr_town" id="831D341A-391B-1B25-E310-B8047C69B181">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[Passenger address town]]></commentInRDBMS>
+<generatorID>87D19798-4CE7-6296-90D4-1B14C2701F3B</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="addr_postcode" id="33077F81-2915-9BCE-C237-5CA3610408F4">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[Passenger address postcode]]></commentInRDBMS>
+<generatorID>5786B685-1CFF-CF7F-99BA-3916E0CE604B</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="country_code" id="7ED03F14-C724-B9A3-6D92-82ED262D98B1">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique country identifier]]></commentInRDBMS>
+<generatorID>DA89C82D-1065-FAF6-533C-EFDA798658F3</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>3</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1D1E5141-FCD7-EBE6-75E8-E66264C28B2A" referredColumn="7B3DC07D-200E-1121-C506-A69328794C97"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="9E260DF9-19E3-0F6F-784D-F84F6B25F56C" name="ADDRESS_PK">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<generatorID>9363C647-3DB0-FA77-745D-0E599C10C491</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A2558C3A-9724-0A28-96B2-F881C6EBDC02"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F3DF77A4-490E-BDB2-CD4A-D612ED724D97" name="ADDRESS_UQ">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<generatorID>4B496161-AA52-32F8-C1B4-531EF253DAC8</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="5A580934-CF16-4258-AD2E-7B1715084FA7"/>
+<colUsage columnID="831D341A-391B-1B25-E310-B8047C69B181"/>
+<colUsage columnID="33077F81-2915-9BCE-C237-5CA3610408F4"/>
+<colUsage columnID="7ED03F14-C724-B9A3-6D92-82ED262D98B1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9FB23719-347A-C741-74B2-0BBAD0E8641E" name="country_addr_fk">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<generatorID>21FAFD5E-72B8-0560-DA11-6099FDCD1EA3</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7ED03F14-C724-B9A3-6D92-82ED262D98B1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

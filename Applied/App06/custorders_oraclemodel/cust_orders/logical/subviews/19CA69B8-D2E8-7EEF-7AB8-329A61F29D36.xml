@@ -1,0 +1,133 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Diagram class="oracle.dbtools.crest.swingui.logical.DPVLogical" name="Logical" id="19CA69B8-D2E8-7EEF-7AB8-329A61F29D36">
+<createdBy>gobin</createdBy>
+<modifiedBy>gobin</modifiedBy>
+<createdTime>2025-04-07 23:56:03 UTC</createdTime>
+<autoRoute>false</autoRoute>
+<boxInbox>true</boxInbox>
+<showLegend>true</showLegend>
+<showLabels>true</showLabels>
+<showRelAttributes>false</showRelAttributes>
+<gridEnabled>false</gridEnabled>
+<showGrid>false</showGrid>
+<diagramColor>-1</diagramColor>
+<legendPosX>1</legendPosX>
+<legendPosY>1</legendPosY>
+<display>false</display>
+<notation>2</notation>
+<showAllDetails>false</showAllDetails>
+<showElements>true</showElements>
+<hideDetailsOnZoomOut>false</hideDetailsOnZoomOut>
+<objectViews>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="0B8A9571-7425-73A8-CC57-229F2CA1A093" otype="Entity" vid="0E2578C0-CA26-8C47-3CA1-40AB9EBFC4A4">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="562" y="37" width="170" height="112"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="306657CE-E24F-CABE-0D52-05933A86A7CC" otype="Entity" vid="A428AD4F-CA28-13E3-45CB-B0CCF7DF23F5">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="565" y="416" width="170" height="112"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="976DFCEC-5DA0-85AA-1B46-2EBAD73C4796" otype="Entity" vid="2266A301-657B-1CA5-4236-FFF103A3C15F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="564" y="232" width="170" height="112"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.TVLegend" oid="ADE56ECD-B004-2ED2-4744-B5E2B599D31B" otype="Legend" vid="46EE450D-C6CE-3C8D-C30C-AB263B72A6CD">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="1" y="1" width="232" height="135"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="BC6B49B0-39A3-47D8-7113-62C716D7FC91" otype="Entity" vid="F7097CCD-4BDB-5C25-64DF-977C9B147208">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="287" y="31" width="190" height="112"/>
+</OView>
+<OView class="oracle.dbtools.crest.swingui.logical.TVEntity" oid="E0890524-7C9D-A188-321B-0BB5B31480D9" otype="Entity" vid="A7AE2584-5947-38C5-F902-8EF08CC932A2">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<bounds x="837" y="418" width="170" height="112"/>
+</OView>
+</objectViews>
+<connectors>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="7D18B37F-3A23-2235-41C5-7858B99254BF" otype="Relation" vid_source="A7AE2584-5947-38C5-F902-8EF08CC932A2" vid_target="A428AD4F-CA28-13E3-45CB-B0CCF7DF23F5">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<sourceLabel class="oracle.dbtools.crest.model.design.Label">
+<site>0</site>
+<labelBounds x="763" y="473" width="68" height="28"/>
+<noBackgroundColor>true</noBackgroundColor>
+<noForegroundColor>true</noForegroundColor>
+</sourceLabel>
+<targetLabel class="oracle.dbtools.crest.model.design.Label">
+<site>2</site>
+<labelBounds x="745" y="477" width="32" height="31"/>
+<noBackgroundColor>true</noBackgroundColor>
+<noForegroundColor>true</noForegroundColor>
+</targetLabel>
+<points>
+<point x="837" y="473"/>
+<point x="735" y="477"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="8E83EE1C-A64B-16CB-9A3C-D87B6A63B333" otype="Relation" vid_source="A428AD4F-CA28-13E3-45CB-B0CCF7DF23F5" vid_target="2266A301-657B-1CA5-4236-FFF103A3C15F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<sourceLabel class="oracle.dbtools.crest.model.design.Label">
+<site>0</site>
+<labelBounds x="732" y="369" width="62" height="33"/>
+<noBackgroundColor>true</noBackgroundColor>
+<noForegroundColor>true</noForegroundColor>
+</sourceLabel>
+<targetLabel class="oracle.dbtools.crest.model.design.Label">
+<site>2</site>
+<labelBounds x="732" y="383" width="75" height="30"/>
+<noBackgroundColor>true</noBackgroundColor>
+<noForegroundColor>true</noForegroundColor>
+</targetLabel>
+<points>
+<point x="732" y="416"/>
+<point x="732" y="344"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="D3638C61-96FE-F4D2-E434-E724574E0E10" otype="Relation" vid_source="F7097CCD-4BDB-5C25-64DF-977C9B147208" vid_target="0E2578C0-CA26-8C47-3CA1-40AB9EBFC4A4">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<sourceLabel class="oracle.dbtools.crest.model.design.Label">
+<site>0</site>
+<labelBounds x="487" y="89" width="46" height="32"/>
+<noBackgroundColor>true</noBackgroundColor>
+<noForegroundColor>true</noForegroundColor>
+</sourceLabel>
+<targetLabel class="oracle.dbtools.crest.model.design.Label">
+<site>2</site>
+<labelBounds x="658" y="-1" width="243" height="32"/>
+<noBackgroundColor>true</noBackgroundColor>
+<noForegroundColor>true</noForegroundColor>
+</targetLabel>
+<points>
+<point x="477" y="89"/>
+<point x="658" y="37"/>
+</points>
+</Connector>
+<Connector class="oracle.dbtools.crest.swingui.logical.TVRelation" oid="DF6EF3D8-6024-3603-832C-20A56506971D" otype="Relation" vid_source="0E2578C0-CA26-8C47-3CA1-40AB9EBFC4A4" vid_target="2266A301-657B-1CA5-4236-FFF103A3C15F">
+<hideElementsInCurrentOnly>false</hideElementsInCurrentOnly>
+<backgroundColor>-16777216</backgroundColor>
+<lineWidth>1</lineWidth>
+<sourceLabel class="oracle.dbtools.crest.model.design.Label">
+<site>0</site>
+<labelBounds x="742" y="155" width="53" height="30"/>
+<noBackgroundColor>true</noBackgroundColor>
+<noForegroundColor>true</noForegroundColor>
+</sourceLabel>
+<targetLabel class="oracle.dbtools.crest.model.design.Label">
+<site>2</site>
+<labelBounds x="744" y="194" width="88" height="32"/>
+<noBackgroundColor>true</noBackgroundColor>
+<noForegroundColor>true</noForegroundColor>
+</targetLabel>
+<points>
+<point x="732" y="147"/>
+<point x="734" y="232"/>
+</points>
+</Connector>
+</connectors>
+</Diagram>

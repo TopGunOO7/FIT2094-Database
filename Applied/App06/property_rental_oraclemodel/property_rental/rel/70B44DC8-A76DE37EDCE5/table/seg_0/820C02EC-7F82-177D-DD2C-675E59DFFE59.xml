@@ -1,0 +1,146 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="820C02EC-7F82-177D-DD2C-675E59DFFE59" name="DAMAGE">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<generatorID>21512701-ACD9-D099-A641-EEF3585BD253</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="dam_no" id="813F7B8F-59D5-6DF5-DE67-61108A599470">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Damage identifier]]></commentInRDBMS>
+<generatorID>0FA0377F-F1EA-1A8C-6A01-14FC54361FEF</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dam_datetime" id="01C96E82-1907-5192-74AF-0BEB2819DE14">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Date and time damage occured]]></commentInRDBMS>
+<generatorID>EA90C886-D469-506C-5355-29DC20ABF1A8</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dam_type" id="52FD3A9D-4C3F-56D1-867C-6C8409075BC8">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Type of damage]]></commentInRDBMS>
+<generatorID>35405D27-A431-CCAC-DD37-25258B40FB03</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dam_cost" id="BDC7E16F-B86C-BE8B-8F81-F7C412CA7DE0">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cost of repairs for damage]]></commentInRDBMS>
+<generatorID>2A3DDFB2-DF91-33F8-BCBB-13818A46AC34</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,6,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="rent_agreement_no" id="6FEE8EF2-1990-E676-BD1F-A29C43782F06">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Rental identifier]]></commentInRDBMS>
+<generatorID>7C0D5330-21F6-3CF4-C246-F1631F43555D</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E4B2D9B9-4546-F018-A925-AD939764300B" referredColumn="AACC7A06-6F3D-C41A-2AAC-79AEEE8BF2C7"/>
+</associations>
+</Column>
+<Column name="pay_no" id="1CD0C4F7-CF07-52E6-5E59-2B55A17A7F34">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Receipt number of payment]]></commentInRDBMS>
+<generatorID>FC3B58CC-A9BC-30C9-39DB-86FE23E700CA</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B9FD1BC7-5D48-B2B0-00FB-89218C7E99F5" referredColumn="F8AE4DD4-A362-B3AB-ACF6-3D458BEBF683"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="3A674AD2-BABD-26A4-33B0-84D9CD4622E9" name="DAMAGE_PK">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<generatorID>85E8CB67-E72C-9709-ACFF-E3989AA4F44A</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="813F7B8F-59D5-6DF5-DE67-61108A599470"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="13DB1F9B-26D0-B062-4D60-8B0A5CC4FA23" name="DAMAGE__IDX">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<ownerDesignName>property_rental</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>B8BB6D29-93FB-EC49-C2F2-EE185C873553</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="1CD0C4F7-CF07-52E6-5E59-2B55A17A7F34"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="060FECC5-B2A7-DBB8-4217-CBF4F98E215E" name="damage_payment_fk">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<generatorID>B8BB6D29-93FB-EC49-C2F2-EE185C873553</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1CD0C4F7-CF07-52E6-5E59-2B55A17A7F34"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="96B3A2C1-2288-0EDA-8B9E-A34AE742C7BD" name="rent_damage">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<generatorID>570C1D94-033B-FB64-523B-24757DCC38F3</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6FEE8EF2-1990-E676-BD1F-A29C43782F06"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

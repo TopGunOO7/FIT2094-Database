@@ -1,0 +1,119 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="2BD24024-2835-0818-2B7F-D5CD5083E05F" name="CRUISE">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-26 13:03:35 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cruise_id" id="1376422C-C80F-18D4-56C0-EF31CDB197AB">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-26 13:03:41 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique cruise identifier]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="crusie_name" id="BFF4FF90-5295-6F52-AEDD-1676943EECD0">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-26 13:04:24 UTC</createdTime>
+<commentInRDBMS><![CDATA[Name of the cruise]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cruise_desc" id="764F978E-17BE-B576-8C30-F81EC70B2AC9">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-26 13:11:09 UTC</createdTime>
+<commentInRDBMS><![CDATA[A brief description of the cruise]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cruise_cost_per_person" id="3896242D-14FA-FCF3-44B8-41F774D140BA">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-26 13:04:24 UTC</createdTime>
+<commentInRDBMS><![CDATA[The cost of the cruise per individual  passenger]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,6,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cruise_dep_datetime" id="EA9DDC6D-A6EF-B835-7C5D-1AD284E0241B">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-26 13:12:39 UTC</createdTime>
+<commentInRDBMS><![CDATA[The cruise departure date and time ]]></commentInRDBMS>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ship_code" id="29C37272-1459-C7EA-BB69-B5DC23740677">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-27 04:41:54 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique ship identifier]]></commentInRDBMS>
+<generatorID>39F586A3-84A7-4000-5D4A-5E50467B21AE</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<referedAttribute>215C50DE-ECDF-8EA5-2D58-132DBC1E21B0</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="EF2D3001-3367-3178-B901-2F1924581D72" name="CRUISE PK">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-26 13:04:05 UTC</createdTime>
+<ownerDesignName>oo_logical</ownerDesignName>
+<engineerTo>
+<item key="717C8B10-123B-10D7-D5AE-EF5392C9BAE3" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>1376422C-C80F-18D4-56C0-EF31CDB197AB</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

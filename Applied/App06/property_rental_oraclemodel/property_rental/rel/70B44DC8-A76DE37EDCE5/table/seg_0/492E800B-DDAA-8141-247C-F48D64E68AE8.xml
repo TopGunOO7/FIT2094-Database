@@ -1,0 +1,94 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="492E800B-DDAA-8141-247C-F48D64E68AE8" name="MAINTENENCE">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<generatorID>04F9687E-8545-C2C3-AE52-87264148C722</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="prop_no" id="9FBAFEB9-6991-5769-251E-00D20C7882FB">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique property identifier]]></commentInRDBMS>
+<generatorID>F4B14D66-6F9F-394F-5FEA-4D517F92F39D</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E34CAACF-A786-BDDA-FFD3-FC8D36E8A8E0" referredColumn="D02C8AE5-B0A0-1F06-0BC6-1EEE650C3064"/>
+</associations>
+</Column>
+<Column name="maint_datetime" id="7F378EB8-8E1D-94B1-2D7D-9D192BEDFF4D">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Date maintenance was carried out]]></commentInRDBMS>
+<generatorID>44569E77-BD55-275A-D9D3-6214E4E6405C</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="maint_desc" id="688BDC06-B672-A6FA-68D5-30A6B4338B06">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Desciption of maintenace carried out]]></commentInRDBMS>
+<generatorID>987294E6-96BA-D1F4-BCCF-5813DCFFBDDB</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="maint_cost" id="CF6A58E8-B157-5DB9-9AC9-0D0CFD153B6D">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<commentInRDBMS><![CDATA[Cost of maintenace item]]></commentInRDBMS>
+<generatorID>998F62D6-9E4E-6EE0-3057-56537F77ACC4</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>8</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,8,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6D565786-B7A8-F104-B284-DFF3CE1B5689" name="MAINTENENCE_PK">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<generatorID>0E1DA0F1-4700-906C-C312-696C99B78142</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7F378EB8-8E1D-94B1-2D7D-9D192BEDFF4D"/>
+<colUsage columnID="9FBAFEB9-6991-5769-251E-00D20C7882FB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8272C30B-7943-D68B-7465-6984F8874C78" name="property_maintenence_fk">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:19:17 UTC</createdTime>
+<generatorID>DEE58A9C-F21D-7809-E518-01551840256C</generatorID>
+<ownerDesignName>property_rental</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9FBAFEB9-6991-5769-251E-00D20C7882FB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

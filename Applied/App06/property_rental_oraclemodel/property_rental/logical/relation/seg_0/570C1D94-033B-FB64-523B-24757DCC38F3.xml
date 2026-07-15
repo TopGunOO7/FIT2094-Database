@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="rent_damage" directorySegmentName="seg_0" id="570C1D94-033B-FB64-523B-24757DCC38F3">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-23 04:08:54 UTC</createdTime>
+<ownerDesignName>property_rental</ownerDesignName>
+<engineerTo>
+<item key="70B44DC8-C539-236C-2CE4-A76DE37EDCE5" value="true"/>
+</engineerTo>
+<sourcePk>E9049268-5909-7C9D-5A27-EE4F9FC4D110</sourcePk>
+<identifying>false</identifying>
+<nameOnSource>responsible_for</nameOnSource>
+<nameOnTarget> </nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>F93F0F77-79EE-FE38-9DF7-55DF62944AC5</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>21512701-ACD9-D099-A641-EEF3585BD253</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

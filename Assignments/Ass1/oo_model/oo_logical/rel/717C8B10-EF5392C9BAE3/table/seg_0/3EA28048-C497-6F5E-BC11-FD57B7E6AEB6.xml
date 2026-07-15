@@ -1,0 +1,102 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3EA28048-C497-6F5E-BC11-FD57B7E6AEB6" name="CABIN">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<generatorID>4AA66BC9-06DF-E0CB-986C-DCEC695E5964</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cabin_no" id="E28DDE2C-05F2-D9DB-A703-20F3737B67E1">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique cabin identifier for a cabin on a  ship]]></commentInRDBMS>
+<generatorID>850D4C6E-A1FB-01DE-B285-1EF407699173</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>5,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ship_code" id="8DE02E94-492B-1F0C-DF31-6EFDEE55E0DF">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[Unique ship identifier]]></commentInRDBMS>
+<generatorID>B3C81131-594D-D840-8FE7-DFE1A444DAB7</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5181F2C6-6316-98B5-E500-BE822A550530" referredColumn="5BAECDB1-B35A-9F39-6E22-86D2A6282D0D"/>
+</associations>
+</Column>
+<Column name="cabin_class" id="E7A10108-04E7-467C-9D5E-B66548687290">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[The class (quality of experience and services availabe) of a cabin in a ship
+I-Interior, B-Balcony, O-Ocean View, S-Suite]]></commentInRDBMS>
+<generatorID>2B8484CD-E0B7-1EA8-7554-DA0BC85E2079</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<constraintName>chk_cabinclass</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="B" description="Balcony"/>
+<valueDef value="I" description="Interior"/>
+<valueDef value="O" description="Ocean View"/>
+<valueDef value="S" description="Suite"/>
+</listOfValues>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cabin_sleeping_cap" id="1D56FFC5-B44A-E9B1-FCE8-E31C2A55BDC1">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<commentInRDBMS><![CDATA[Sleeping capacity of a cabin on a ship ]]></commentInRDBMS>
+<generatorID>27276394-4F9F-835F-20D2-7D95BE48D55A</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>1</dataTypePrecision>
+<ownDataTypeParameters>,1,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="306A89E2-9621-537C-D39E-963C6DD41665" name="CABIN_PK">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<generatorID>398C0A43-DD52-D187-2DB0-067B9B5CCDE6</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E28DDE2C-05F2-D9DB-A703-20F3737B67E1"/>
+<colUsage columnID="8DE02E94-492B-1F0C-DF31-6EFDEE55E0DF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3CF2BB5C-8EAF-DC90-F56D-10E1AA713FD5" name="ship_cabin_fk">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-30 05:37:46 UTC</createdTime>
+<generatorID>853FDAC4-051F-D6A2-14DB-2658055DFA28</generatorID>
+<ownerDesignName>oo_logical</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8DE02E94-492B-1F0C-DF31-6EFDEE55E0DF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,97 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2055D8DF-DEDA-0F60-E196-C6136CA0A07D" name="CUSTOMER">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-08 02:25:09 UTC</createdTime>
+<generatorID>BC6B49B0-39A3-47D8-7113-62C716D7FC91</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cust_no" id="087B6166-1B07-ECF0-8B2F-D5ACC2BFBEC4">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-08 02:25:09 UTC</createdTime>
+<commentInRDBMS><![CDATA[customer number]]></commentInRDBMS>
+<generatorID>F01F7583-4263-C926-9EF7-C1FC7BD0CA67</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>7</dataTypePrecision>
+<ownDataTypeParameters>,7,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cust_name" id="6AA5E968-9FB1-B1A6-7131-781932C2829D">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-08 02:25:09 UTC</createdTime>
+<commentInRDBMS><![CDATA[Customer name]]></commentInRDBMS>
+<generatorID>E150F0DC-F732-6D7E-36F9-756A43982B74</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cust_address" id="E6668175-C589-DE16-0D9C-AB432D45E8EA">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-08 02:25:09 UTC</createdTime>
+<commentInRDBMS><![CDATA[customer address]]></commentInRDBMS>
+<generatorID>C3295E6D-DFC6-A9D5-F1FB-B1AEE9466864</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cust_phone" id="F849B86B-BF29-DEDA-3FE4-46607B115CF9">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-08 02:25:09 UTC</createdTime>
+<commentInRDBMS><![CDATA[customer phone]]></commentInRDBMS>
+<generatorID>F926A186-89AB-9ABA-5B69-1507EBA61B84</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cust_level" id="27AE2B26-8FAC-2EA6-A060-853CD0C0B2EB">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-08 02:25:09 UTC</createdTime>
+<generatorID>38AC3EDD-71E0-1F99-8D9B-19808101D5A7</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<constraintName>chk_custlevel</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<listOfValues>
+<valueDef value="B" description="BRONZE"/>
+<valueDef value="G" description="GOLD"/>
+<valueDef value="S" description="SILVER"/>
+</listOfValues>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F8BA532D-6EC6-6A39-AAF6-147A48E32554" name="CUSTOMER_PK">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-08 02:25:09 UTC</createdTime>
+<generatorID>6FEEDDA2-4D63-624E-DA1F-0A5D641AF8FF</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="087B6166-1B07-ECF0-8B2F-D5ACC2BFBEC4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

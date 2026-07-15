@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="907DE24F-DA90-1DFC-8D3C-578046D8867E" containerWithKeyObject="0770DCFC-409E-7F05-D372-6D577AEF4DE4" localFKIndex="24229E0E-DDEC-CF11-04DB-6B6BEA2D3A30" name="prod_orderline_fk">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-08 02:25:10 UTC</createdTime>
+<generatorID>8E83EE1C-A64B-16CB-9A3C-D87B6A63B333</generatorID>
+<ownerDesignName>cust_orders</ownerDesignName>
+<referredTableLongName>PRODUCT</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>C161259B-891C-12CC-DF17-3EED7D37B60A</referredTableID>
+<keyObject>10B6DB8D-E416-2C1B-BC81-287C04FD778D</keyObject>
+<referredKeyID>10B6DB8D-E416-2C1B-BC81-287C04FD778D</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>prod_no</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

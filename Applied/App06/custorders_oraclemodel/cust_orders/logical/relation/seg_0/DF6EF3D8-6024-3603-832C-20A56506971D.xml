@@ -1,0 +1,21 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="order_ol_fk" directorySegmentName="seg_0" id="DF6EF3D8-6024-3603-832C-20A56506971D">
+<createdBy>gobin</createdBy>
+<createdTime>2025-04-08 01:30:45 UTC</createdTime>
+<ownerDesignName>cust_orders</ownerDesignName>
+<engineerTo>
+<item key="D2FDF29F-78CF-B6EE-B765-22C8CCE5BD60" value="true"/>
+</engineerTo>
+<sourcePk>69E2BBAB-DC43-8ECB-5B3F-28DB69A5A265</sourcePk>
+<identifying>true</identifying>
+<nameOnSource>includes</nameOnSource>
+<nameOnTarget>                         </nameOnTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>0B8A9571-7425-73A8-CC57-229F2CA1A093</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>976DFCEC-5DA0-85AA-1B46-2EBAD73C4796</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
